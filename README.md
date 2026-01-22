@@ -1,6 +1,6 @@
 -- НАСТРОЙКИ
 local CORRECT_KEY = "hruytofre-Femboy-lover" -- ← тут твой правильный ключ
-local TEXT_TO_COPY = "https://example.com/getkey" -- что копируется
+local TEXT_TO_COPY = "https://link-target.net/3040899/tql8GVsvZetK" -- что копируется
 
 -- SERVICES
 local Players = game:GetService("Players")
